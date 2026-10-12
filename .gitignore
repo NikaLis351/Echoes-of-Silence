@@ -1,0 +1,15 @@
+# Unreal generated folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.sln
+
+# OS junk
+Thumbs.db
+.DS_Store
