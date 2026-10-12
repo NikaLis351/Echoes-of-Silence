@@ -13,3 +13,9 @@ Saved/
 # OS junk
 Thumbs.db
 .DS_Store
+# macOS metadata
+.DS_Store
+._*
+
+# Unreal per-user developer content
+Content/Developers/
